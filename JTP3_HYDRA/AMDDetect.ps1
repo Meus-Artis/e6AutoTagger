@@ -3,7 +3,7 @@ if (-not $gpus) {
     Write-Error "No AMD GPU detected."
     exit 1
 }
-$gpuString = "Renoir"
+$gpuString = ($gpus -join " ").ToLower()
 $arch = $null
 switch -Regex ($gpuString) {
     "MI25$"               { $arch = "900"; $nightly = 1; break }
