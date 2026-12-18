@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         e621 Autotagger
 // @namespace    https://MeusArtis.ca
-// @version      1.5.1
+// @version      1.5.4
 // @author       Meus Artis
 // @description  Adds a button that automatically tags e621 images and videos
 // @icon         https://www.google.com/s2/favicons?domain=e621.net
@@ -9,7 +9,8 @@
 // @downloadURL  https://meusartis.ca/e6tagger.user.js
 // @match        https://e621.net/uploads/new
 // @match        https://e926.net/uploads/new
-// @match        https://e6ai.net/uploads/new
+// @match        https://floofgens.net/uploads/new
+// @match        https://blep.art/uploads/new
 // @license      CC BY-NC-SA 4.0
 // @grant        GM_xmlhttpRequest
 // @grant        GM_registerMenuCommand
@@ -87,7 +88,7 @@
         const button = document.createElement("button");
         button.textContent = "Tag Automatically";
         button.classList.add("toggle-button");
-        button.title = "Powered By JTP³ Hydra, Hosted By Meus Artis";
+        button.title = "Powered By JTP³•⁵ Hydra, Hosted By Meus Artis";
         const warningText = document.createElement("span");
         warningText.textContent = "⚠️Manually review tags, or increase confidence setting in userscript.";
         warningText.style.color = "yellow";
